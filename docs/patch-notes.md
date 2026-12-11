@@ -41,3 +41,4 @@
 - patch 46 — ember merlin — pomodoro flow
 - patch 47 — ember merlin — pomodoro flow
 - patch 48 — ember merlin — pomodoro flow
+- patch 52 — ember merlin — pomodoro flow
